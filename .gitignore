@@ -1,6 +1,6 @@
 build/
 build-*/
-coverage.html
+coverage*.html
 coverage.css
 cppcheck-report.txt
 *.gcda
